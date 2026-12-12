@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Ventura;Luciano;;;
+FN:Luciano Ventura
+ORG:Protección Solar La Torre Guatemala
+TITLE:Gerente General
+TEL;TYPE=CELL,VOICE,pref:+50256517321
+EMAIL;TYPE=INTERNET:proteccionsolarlatorre@gmail.com
+URL:https://www.proteccionsolarlatorre.com/
+ADR;TYPE=WORK:;;;;;;Guatemala
+END:VCARD
